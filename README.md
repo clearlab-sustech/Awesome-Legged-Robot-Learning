@@ -39,6 +39,8 @@ This repository is inspired by and references the following excellent paper list
 - [[arXiv 24.05\]](https://arxiv.org/abs/2405.10830) CTS: Concurrent Teacher-Student Reinforcement Learning for Legged Locomotion
 - [[arXiv 24.06\]](https://arxiv.org/abs/2406.10759) Humanoid Parkour Learning 
 - [[arXiv 24.08\]](https://arxiv.org/abs/2408.13740) PIE: Parkour with Implicit-Explicit Learning Framework for Legged Robots
+- [[arXiv 25.01\]](https://arxiv.org/abs/2501.10100) Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics
+- [[arXiv 25.06\]](https://arxiv.org/abs/2506.09588) Attention-Based Map Encoding for Learning Generalized Legged Locomotion
 - [[arXiv 25.06\]](https://arxiv.org/abs/2506.11470) Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion
 - [[arXiv 25.09\]](https://arxiv.org/abs/2509.23745) LocoFormer: Generalist Locomotion via Long-Context Adaptation
 - [[arXiv 25.09\]](https://arxiv.org/abs/2509.09106) LIPM-Guided Reinforcement Learning for Stable and Perceptive Locomotion in Bipedal Robots
@@ -65,6 +67,7 @@ This repository is inspired by and references the following excellent paper list
 - [[arXiv 25.02\]](https://arxiv.org/abs/2502.01465) Embrace Collisions: Humanoid Shadowing for Deployable Contact-Agnostics Motions
 - [[arXiv 25.02\]](https://arxiv.org/abs/2502.03206) HugWBC: A Unified and General Humanoid Whole-Body Controller for Fine-Grained Locomotion
 - [[arXiv 25.02\]](https://arxiv.org/abs/2502.13013) HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit
+- [[arXiv 25.03\]](https://arxiv.org/abs/2503.14734) GR00T N1: An Open Foundation Model for Generalist Humanoid Robots
 - [[arXiv 25.04\]](https://arxiv.org/abs/2504.21738) LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning
 - [[arXiv 25.05\]](https://arxiv.org/abs/2505.22974) Learning coordinated badminton skills for legged manipulators
 - [[arXiv 25.05\]](https://arxiv.org/abs/2505.02833) TWIST: Teleoperated Whole-Body Imitation System
