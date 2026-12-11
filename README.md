@@ -28,6 +28,7 @@ This repository is inspired by and references the following excellent paper list
 
 
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [[arXiv 21.09\]](https://arxiv.org/abs/2109.11978) Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning
 - [[arXiv 22.01\]](https://arxiv.org/abs/2201.08117) Learning Robust Perceptive Locomotion for Quadrupedal Robots in the Wild
 - [[arXiv 22.02\]](https://arxiv.org/abs/2202.05481) Concurrent Training of a Control Policy and a State Estimator for Dynamic and Robust Legged Locomotion
